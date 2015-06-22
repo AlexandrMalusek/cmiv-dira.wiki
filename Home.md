@@ -7,7 +7,7 @@ cmiv-dira is a Matlab implementation of a model based iterative image reconstruc
 **More information:**
   * News
   * Examples
-  * Contributors
+  * [[Contributors|Contributors]]
   * List of publications
 
 **Documentation:**
