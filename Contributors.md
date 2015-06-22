@@ -1,5 +1,3 @@
-#summary List of contributors.
-
 ## Contributors
 
 ### Students
