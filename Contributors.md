@@ -1,5 +1,3 @@
-## Contributors
-
 ### Students
   * Arif Muhammad, MSc, 2010
   * Oscar Grandell, MSc, 2012
